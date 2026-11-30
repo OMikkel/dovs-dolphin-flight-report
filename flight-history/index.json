@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "latest_id": "20261129T230550Z-phase-4-cda5826b720a1a92",
+  "latest_id": "20261130T230819Z-phase-4-d45be51129967d13",
   "reports": [
+    {
+      "id": "20261130T230819Z-phase-4-d45be51129967d13",
+      "path": "runs/20261130T230819Z-phase-4-d45be51129967d13/",
+      "phase": "4",
+      "generated_at": "2026-11-30T23:08:19.608061+00:00",
+      "branch": "main",
+      "commit": "eae40d68dde52826e8eaa50f8f954abf8c73bea8",
+      "commit_url": "https://gitlab.au.dk/au763399/dovs-gitlab/-/commit/eae40d68dde52826e8eaa50f8f954abf8c73bea8",
+      "pipeline_url": "https://gitlab.au.dk/au763399/dovs-gitlab/-/pipelines/702699",
+      "total": 17,
+      "passed": 17,
+      "failed": 0,
+      "duration_seconds": 0.784
+    },
     {
       "id": "20261129T230550Z-phase-4-cda5826b720a1a92",
       "path": "runs/20261129T230550Z-phase-4-cda5826b720a1a92/",
