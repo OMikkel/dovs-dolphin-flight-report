@@ -1,0 +1,13 @@
+int main() {
+    var result: int = 0;
+    var first: string = "app";
+    var second: string = "apple";
+
+    if (first < second) result = result + 1;
+    if (first <= "app") result = result + 1;
+    if (second > first) result = result + 1;
+    if (second >= "apple") result = result + 1;
+    if ("banana" > "apple") result = result + 1;
+
+    return result;
+}
