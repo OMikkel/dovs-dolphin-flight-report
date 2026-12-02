@@ -1,7 +1,0 @@
-
---------------------
-🚂 | Running 'string ordering rejects mismatched types' ...
-Error: ([36m"src/tests/phase5/string_ordering_type_mismatch_test.dlp" @ 2:17-28[0m): Type mismatch: expected int but found string.
-DOLPHIN_TEST_RESULT expected=rejected actual=rejected
-✅ | Test 'string ordering rejects mismatched types' failed as expected.
-
